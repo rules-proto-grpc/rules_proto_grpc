@@ -8,12 +8,12 @@ def _download_plugins(module_ctx):
     # Breaking plugin
     for version, platform, hash in [
         # renovate-gh-plugin: bufbuild/buf
-        ("v1.66.0", "darwin-arm64", "c5580f0eb9202644bc29c774ced39dd8e5c96f701c69e9edb109c419be163330"),
-        ("v1.66.0", "darwin-x86_64", "dd580578638ce0036a9581889e9af182ae4bf570155c18e9f3aa52899a4cfb94"),
-        ("v1.66.0", "linux-arm64", "19ac04d38b2cec2cf8d5b13b1317b354987291d63a2f5c63c1d836aa8f910d25"),
-        ("v1.66.0", "linux-x86_64", "feaab9ee6bfb0a74de79c519767d62543b30bff09a16efc95642e8c1e1339990"),
-        ("v1.66.0", "windows-arm64", "6a0feae716523a97be0f3c8423241b0c04cd9077ad5fc48b27e7f0582b4eae40"),
-        ("v1.66.0", "windows-x86_64", "5ef6e79b9802c99927854123df6dc162471ef7694c1b313dcc80bd86356b627e"),
+        ("v1.76.0", "darwin-arm64", "756c6bce38ff12532cc326185dd4d5ac59511f66c2508a4b0dc4431b87a41234"),
+        ("v1.76.0", "darwin-x86_64", "2496cd06664671e452ebf146eb317ce259eab199e029abef8f53755c35824a26"),
+        ("v1.76.0", "linux-arm64", "aa889a830edc894ab3b187ae09d860665794e53587ea900d422da19469d3a205"),
+        ("v1.76.0", "linux-x86_64", "130e14c12e4edfe0732c1b0a4cb4f57a7a51c2e7b4b9f8449c81689c75f77ee1"),
+        ("v1.76.0", "windows-arm64", "d7fbc80d8db086e349368a364ba087f2400a9203e62759d2cec2d73cf2988d15"),
+        ("v1.76.0", "windows-x86_64", "f77fb8b43d511b0bb472e7af60c9d287c959931734559bc87f663c6480a6c2e0"),
     ]:
         http_file(
             name = "buf_breaking_plugin_{}".format(platform.replace("-", "_")),
@@ -29,12 +29,12 @@ def _download_plugins(module_ctx):
     # Lint plugin
     for version, platform, hash in [
         # renovate-gh-plugin: bufbuild/buf
-        ("v1.66.0", "darwin-arm64", "30a8ff2cd578d84cedc400fe13e189643d5352f4d7f6002140a80d0e116185a1"),
-        ("v1.66.0", "darwin-x86_64", "16a5fdfe8a18be3485b41ded41b015bb18b0391f48793b446cee8035372cfabb"),
-        ("v1.66.0", "linux-arm64", "7b6878fde2136c822d1e70f01becb5bcd595d83096ca8ca93396a68f81f5876d"),
-        ("v1.66.0", "linux-x86_64", "f19f7288c9afdb6fcb34ec022aa4e347f49dc8ce9cc5a5d166b6251619d45d13"),
-        ("v1.66.0", "windows-arm64", "980d8abbf9c44dfdc64b51cfed36acab8e73237e8bb3773df34721673d25000a"),
-        ("v1.66.0", "windows-x86_64", "22e0ec3e4a53be8e856408a886ac6c0bf19364dff9164e3cb4fdbe22c5ff1da0"),
+        ("v1.76.0", "darwin-arm64", "ff1b65adc4e8fbc218dd12def450cd198d4dd79773a0feee9528fa682151d1ec"),
+        ("v1.76.0", "darwin-x86_64", "75ce49761ea2a66ee2bd6207ae1fac0589e8fb990e7a64b018a3bbf5adb3e7be"),
+        ("v1.76.0", "linux-arm64", "394cc99f9c28b2ced264370970682019ace1c4db980c8f16b349a2abef8e2e55"),
+        ("v1.76.0", "linux-x86_64", "e1eeb9f28a89cd67a049c598825162ad36f2257f4621fa36ba0fc8a3ab19b830"),
+        ("v1.76.0", "windows-arm64", "384cc1dc870b6f88fcfcadadc3b7b77368da393d1ff7c87e9b747e4a0125184f"),
+        ("v1.76.0", "windows-x86_64", "f22d887baf44d327578b519b0afe65ae8b78a488054871df5f46435d52a1dabd"),
     ]:
         http_file(
             name = "buf_lint_plugin_{}".format(platform.replace("-", "_")),
